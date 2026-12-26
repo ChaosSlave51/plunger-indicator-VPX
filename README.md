@@ -27,9 +27,10 @@ Open **F12 → Plugins → Plunger Indicator** to change the horizontal position
 
 Turn on **Preview position** to hold the meter at 65% while you place it. Turn preview off to resume the live reading. Use **Save changes → Save Globally** to keep your settings for all tables, or **Save as Table Override** to apply them to the current table.
 
-## Companion plugin
+## Other VPX plugins
 
-Bring the Stern Fire or Action Button lamp back into view when your camera crops out the lockdown bar. [LockbarButton for VPX](https://github.com/ChaosSlave51/Lockbar-button-VPX)
+- Bring the Stern Fire or Action Button lamp back into view when your camera crops out the lockdown bar. [LockbarButton for VPX](https://github.com/ChaosSlave51/Lockbar-button-VPX)
+- Put a rules card or reference image on the playfield and save its placement per table. [CheatSheet for VPX](https://github.com/ChaosSlave51/CheatSheet-VPX)
 
 ## Build from source
 
